@@ -9,7 +9,7 @@ export function cosineSimilarity(vecA: number[], vecB: number[]): number {
   const magnitudeB = Math.sqrt(vecB.reduce((sum, b) => sum + b * b, 0));
 
   if (magnitudeA === 0 || magnitudeB === 0) {
-    return 0; // Return 0 if one of the magnitudes is 0 to avoid division by zero
+    return 0;
   }
 
   return dotProduct / (magnitudeA * magnitudeB);

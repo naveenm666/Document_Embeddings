@@ -9,26 +9,26 @@
     "start": "node dist/index.js"
   },
   "dependencies": {
-    "@ai-sdk/mistral": "^2.0.25",
     "@langchain/community": "^0.3.0",
     "@langchain/core": "^0.3.68",
     "@mistralai/mistralai": "^1.0.0",
     "@supabase/supabase-js": "^2.39.0",
     "ai": "^3.0.0",
-    "axios": "^1.6.0",
+    "docx-pdf-converter": "^1.2.2",
     "dotenv": "^16.3.1",
     "express": "^4.18.2",
     "langchain": "^0.1.19",
-    "mammoth": "^1.11.0",
+    "mammoth": "~1.9.0",
     "multer": "^1.4.5-lts.1",
     "ollama-ai-provider": "^0.14.0",
-    "pdf-parse": "^1.1.1",
-    "zod": "^3.25.76"
+    "pdfjs-dist": "^3.4.120",
+    "puppeteer": "23.7.0"
   },
   "devDependencies": {
     "@types/express": "^4.17.21",
     "@types/multer": "^1.4.11",
     "@types/node": "^20.10.0",
+    "@types/pdfjs-dist": "^2.10.378",
     "tsx": "^4.7.0",
     "typescript": "^5.3.3"
   }

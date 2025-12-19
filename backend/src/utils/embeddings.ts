@@ -52,11 +52,6 @@ async function createMistralEmbeddings(text: string): Promise<number[]> {
   return response.data[0].embedding;
 }
 
-/**
- * Create embeddings using the configured provider (Mistral AI or Ollama)
- * @param text - The text to embed
- * @returns Promise<number[]> - The embedding vector
- */
 export async function createEmbeddings(text: string): Promise<number[]> {
   switch (EMBEDDING_PROVIDER) {
     case 'mistral':

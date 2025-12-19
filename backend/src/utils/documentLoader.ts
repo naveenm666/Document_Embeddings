@@ -3,11 +3,6 @@ import { DocxLoader } from '@langchain/community/document_loaders/fs/docx';
 import { TextLoader } from 'langchain/document_loaders/fs/text';
 import path from 'path';
 
-/**
- * Load document content based on file type
- * @param filePath - Path to the document file
- * @returns Promise with loaded documents
- */
 export async function loadDocument(filePath: string) {
   const extension = path.extname(filePath).toLowerCase();
   let loader;
